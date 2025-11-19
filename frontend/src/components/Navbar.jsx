@@ -1,32 +1,3 @@
-// import { Link } from "react-router-dom";
-// import "../styles/navbar.css";
-// import logo from "../assets/hero-bg.png"
-// const Navbar = () => {
-//   return (
-//     <header className="header">
-//       <div className="logo">Smart Chamber</div>
-
-//       <nav className="nav-links">
-//         <Link to="/" className="nav-link">Home</Link>
-//         <Link to="/questions" className="nav-link">Features</Link>
-//         <Link to="/questions" className="nav-link">How It Works</Link>
-//         <Link to="/questions" className="nav-link">Area of Law</Link>
-//         <Link to="/questions" className="nav-link">Resources</Link>
-//         <Link to="/questions" className="nav-link">About Us</Link>
-//         <Link to="/questions" className="nav-link">Admin Reviews & Appeals</Link>
-//       </nav>
-
-//       <div className="auth-buttons">
-//         <Link to="/login" className="btn-login">Login</Link>
-//         <Link to="/signup" className="btn-signup">Sign Up</Link>
-//       </div>
-//     </header>
-//   );
-// };
-
-// export default Navbar;
-
-
 import { Link } from "react-router-dom";
 import { useState, useEffect } from "react";
 import "../styles/navbar.css";
@@ -71,3 +42,4 @@ const Navbar = () => {
     </header>
   );
 };
+export default Navbar;
